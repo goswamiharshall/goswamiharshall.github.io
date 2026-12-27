@@ -1,4 +1,4 @@
-import{r as Ye,g as ox,j as mn,m as ax}from"./index-D3YoVNHG.js";/**
+import{r as Ye,g as ox,j as mn,m as ax}from"./index-BDzvPqDF.js";/**
  * @license
  * Copyright 2010-2024 Three.js Authors
  * SPDX-License-Identifier: MIT
